@@ -1,0 +1,1 @@
+import {defineConfig} from '@playwright/test';export default defineConfig({testDir:'./tests',use:{baseURL:'http://localhost:5176'},webServer:{command:'npm run dev -- --host 127.0.0.1 --port 5176 --strictPort',url:'http://localhost:5176',reuseExistingServer:!process.env.CI}});
