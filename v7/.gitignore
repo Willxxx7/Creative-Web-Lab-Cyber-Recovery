@@ -1,0 +1,5 @@
+node_modules/
+dist/
+public/cinematic.mp4
+playwright-report/
+test-results/
