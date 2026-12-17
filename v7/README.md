@@ -1,0 +1,4 @@
+# V7 Final Edition
+From repository root: cd v7; npm.cmd install; New-Item -ItemType Directory -Force public; Copy-Item ..\output\CreativeWebLab_Enhanced.mp4 public\cinematic.mp4; npm.cmd run dev -- --port 5177
+Open http://localhost:5177. Video copy optional. Use Automatic demo for successful recovery or Fault challenge before diagnostics for a failed database and authentication verification. Select safe remediation, rerun verification, restore access and export JSON. All actions are fictional. V5/V6 remain unchanged. Three.js sphere has shaded surface and server markers, not geographical continents. Audio uses existing cinematic and Web Audio tones.
+Tests: npx.cmd playwright install chromium; npm.cmd test. Build: npm.cmd run build.
