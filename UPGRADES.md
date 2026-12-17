@@ -1,0 +1,4 @@
+# Interactive and cinematic upgrades
+Run build.ps1 first, then powershell -ExecutionPolicy Bypass -File .\enhance.ps1. Open output/CreativeWebLab_Enhanced.mp4. This adds a continuous original synthesised soundtrack, glow and grading using FFmpeg. Original files remain intact.
+For the interactive website run python -m http.server 8000 --directory web and visit http://localhost:8000. Select a local MP4 in cinematic mode. No upload occurs. Diagnostics and repair are fictional, and all checks are simulated. No external JS dependencies.
+For Natron, open a fresh project and run natron_advanced.py in Script Editor. Optional Glow and ColorCorrect nodes depend on installed plugin IDs; inspect the console and adjust properties manually. Render the writer to advanced PNGs if desired. The enhanced MP4 pipeline uses FFmpeg independently, not these Natron renders.
